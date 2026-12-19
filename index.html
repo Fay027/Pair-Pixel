@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pair &amp; Pixel | Digital Solutions &amp; Support Studio</title>
+<meta name="description" content="Pair &amp; Pixel is a husband-and-wife digital solutions studio. We help individuals and businesses build, run and grow online, with websites, apps, technical support and digital tools. Focused on South Africa.">
+<link rel="canonical" href="https://YOUR-DOMAIN.example/"><!-- PLACEHOLDER: replace with the real domain -->
+<meta name="theme-color" content="#1f2124">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pair &amp; Pixel">
+<meta property="og:locale" content="en_ZA">
+<meta property="og:title" content="Pair &amp; Pixel | Two minds. One digital vision.">
+<meta property="og:description" content="Your digital partner for building, running and growing online.">
+<meta property="og:url" content="https://YOUR-DOMAIN.example/">
+<!-- Add <meta property="og:image" content="..."> once you have a share image -->
+<meta name="twitter:card" content="summary">
+<!-- Structured data. PLACEHOLDER: replace YOUR-DOMAIN.example. No address, phone or ratings are included because none were supplied. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://YOUR-DOMAIN.example/#org","name":"Pair & Pixel","url":"https://YOUR-DOMAIN.example/","slogan":"Two minds. One digital vision.","description":"A husband-and-wife digital solutions and support studio helping individuals and businesses build, run and grow online.","areaServed":{"@type":"Country","name":"South Africa"}},
+{"@type":"ProfessionalService","@id":"https://YOUR-DOMAIN.example/#business","name":"Pair & Pixel","url":"https://YOUR-DOMAIN.example/","description":"Websites, web applications, technical support, software setup and digital guidance.","areaServed":{"@type":"Country","name":"South Africa"},"parentOrganization":{"@id":"https://YOUR-DOMAIN.example/#org"}},
+{"@type":"WebSite","@id":"https://YOUR-DOMAIN.example/#website","url":"https://YOUR-DOMAIN.example/","name":"Pair & Pixel","inLanguage":"en-ZA","publisher":{"@id":"https://YOUR-DOMAIN.example/#org"}},
+{"@type":"Service","name":"Build","serviceType":"Website and application development","description":"Custom business websites, landing pages, redesigns, web applications and custom digital experiences.","provider":{"@id":"https://YOUR-DOMAIN.example/#org"},"areaServed":{"@type":"Country","name":"South Africa"}},
+{"@type":"Service","name":"Set up & Support","serviceType":"Technical support and software setup","description":"Basic IT support, troubleshooting, business software setup, digital onboarding and platform configuration.","provider":{"@id":"https://YOUR-DOMAIN.example/#org"},"areaServed":{"@type":"Country","name":"South Africa"}},
+{"@type":"Service","name":"Grow & Explore","serviceType":"Digital tools guidance","description":"Recommended platforms and tools, guides, and Ready-to-Launch Affiliate Websites.","provider":{"@id":"https://YOUR-DOMAIN.example/#org"},"areaServed":{"@type":"Country","name":"South Africa"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Who is Pair & Pixel for?","acceptedAnswer":{"@type":"Answer","text":"Individuals, entrepreneurs and businesses, from small businesses to larger organisations, who want to build, set up, manage or grow their online presence."}},
+{"@type":"Question","name":"Where do you work?","acceptedAnswer":{"@type":"Answer","text":"We are focusing on South African clients first. Our digital services are online, so we are also happy to hear from people elsewhere."}},
+{"@type":"Question","name":"Do I have to use Systeme.io?","acceptedAnswer":{"@type":"Answer","text":"No. We are platform independent and choose the right tools for each project, which may include Systeme.io, custom code, GitHub, Vercel, Lovable or others."}},
+{"@type":"Question","name":"Will a Ready-to-Launch Affiliate Website make me money?","acceptedAnswer":{"@type":"Answer","text":"We cannot promise income, sales or any outcome. The website is a starting point. You create the content, do the marketing and build your own audience."}},
+{"@type":"Question","name":"Do you earn money from the tools you recommend?","acceptedAnswer":{"@type":"Answer","text":"Some recommendations may include affiliate links, which means we may earn a commission. We say so wherever it applies."}}]}
+]}
+</script>
+<script>
+/* Show the intro on a first visit only (or when the address ends in #intro). Without JS the homepage simply shows. */
+(function () {
+  var d = document.documentElement;
+  try { if (!localStorage.getItem("pp-intro-seen") || location.hash === "#intro") d.classList.add("has-intro"); }
+  catch (e) { d.classList.add("has-intro"); }
+})();
+</script>
+<style>
+/* ============ 1. EDIT COLOURS HERE ============ */
+:root {
+  --bg: #1f2124;        /* charcoal */
+  --bg-glow: #2a2d31;   /* soft centre lift */
+  --ivory: #f3ede1;     /* warm ivory */
+  --accent: #c4a97a;    /* muted brass */
+  --muted: rgba(243, 237, 225, .68);
+  --merged: #898782;    /* solid P once the pixel P has joined into it */
+}
+
+* { box-sizing: border-box; margin: 0; }
+html, body { background: var(--bg); color: var(--ivory); line-height: 1.6; font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+
+.logo { width: min(92vw, 780px); height: auto; overflow: visible; display: block; }
+
+/* ============ 2. DEFAULT (PRE-ANIMATION) STATES ============ */
+.solid, .pix rect, .word, .tag { opacity: 0; }
+.pix rect { fill: var(--ivory); transform-box: fill-box; transform-origin: center; }
+.mark { transform-box: view-box; transform-origin: 320px 99px; }
+
+.solid { fill: var(--ivory); fill-rule: evenodd; }
+.word  { fill: var(--ivory); font-size: 30px; font-weight: 500; letter-spacing: 12px; text-anchor: middle; }
+.word .amp { fill: var(--accent); }
+.tag   { fill: var(--muted); font: italic 400 17px Georgia, "Times New Roman", serif; letter-spacing: 1px; text-anchor: middle; }
+
+/* ============ 3. ANIMATIONS (timings come from the TIMING object in the script) ============ */
+.play .pix rect {
+  animation:
+    pop  .55s cubic-bezier(.2,.8,.3,1) var(--appear) backwards,
+    tint 1.1s ease-in-out var(--assemble) both;
+  opacity: 1;
+}
+.play .pix g { animation: fly 1.1s cubic-bezier(.65,0,.25,1) var(--assemble) backwards; }
+.play .solid { animation: fadeIn var(--solid-dur) ease-out var(--solid-at) backwards; opacity: 1; }
+.play .mark  { animation: settle 1.1s cubic-bezier(.3,.7,.2,1) var(--settle-at) backwards; }
+.play .word  { animation: wordIn 1.1s cubic-bezier(.2,.7,.2,1) var(--word-at) backwards; opacity: 1; }
+.play .tag   { animation: fadeUp 1.1s ease-out var(--tag-at) backwards; opacity: 1; }
+
+@keyframes pop    { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes fly    { from { transform: translate(var(--sx), var(--sy)); } to { transform: translate(0, 0); } }
+@keyframes tint   { from { fill: var(--ivory); } to { fill: var(--accent); } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes settle { from { transform: scale(1.04); } to { transform: scale(1); } }
+@keyframes wordIn { from { opacity: 0; letter-spacing: 22px; } to { opacity: 1; letter-spacing: 12px; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* ============ INTRO SCREEN (sits on top of the homepage) ============ */
+.intro {
+  display: none; position: fixed; inset: 0; z-index: 30; background: var(--bg);
+  flex-direction: column; align-items: center; justify-content: center; padding: 24px;
+}
+.has-intro .intro { display: flex; }
+.has-intro, .has-intro body { overflow: hidden; }
+.intro::before { /* the soft centre glow, kept separate so it can fade before the pixel burst */
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 42%, var(--bg-glow) 0%, transparent 70%);
+  transition: opacity 1.1s ease;
+}
+.intro.locking::before { opacity: 0; }
+.intro.gone { visibility: hidden; }
+.intro.fading { opacity: 0; transition: opacity .5s ease; }
+
+/* P + P come together and lock */
+/* The Ps pull back a touch, then the pixel P slides completely into the solid P (70 units each,
+   so both end up in the same spot). The solid P dims so the pixels read clearly inside it. */
+#stage.lock #p1Move { animation: joinL 1.5s cubic-bezier(.45, 0, .2, 1) forwards; }
+#stage.lock #p2Move { animation: joinR 1.5s cubic-bezier(.45, 0, .2, 1) forwards; }
+#stage.lock .mark   { animation: lockPulse 1.5s ease-in-out forwards; }
+#stage.lock .solid  { animation: solidDim 1.5s ease-in-out forwards; }
+@keyframes joinL { 0% { transform: translateX(0); } 20% { transform: translateX(-8px); } 66% { transform: translateX(73px); } 82% { transform: translateX(69px); } 100% { transform: translateX(70px); } }
+@keyframes joinR { 0% { transform: translateX(0); } 20% { transform: translateX(8px); }  66% { transform: translateX(-73px); } 82% { transform: translateX(-69px); } 100% { transform: translateX(-70px); } }
+@keyframes lockPulse { 0%, 64% { transform: scale(1); } 78% { transform: scale(1.07); } 100% { transform: scale(1.04); } }
+@keyframes solidDim { 0%, 50% { fill: var(--ivory); } 100% { fill: var(--merged); } }
+#stage.burst .mark  { opacity: 0; }
+#stage.leaving .word, #stage.leaving .tag { opacity: 0; transition: opacity .6s ease; }
+
+/* Invitation */
+.invite { margin-top: clamp(4px, 1.5vh, 16px); text-align: center; opacity: 0; visibility: hidden; }
+.invite-line { font-size: 12px; letter-spacing: .34em; margin-left: .34em; color: var(--muted); }
+.enter {
+  position: relative; margin-top: 12px; padding: 8px 4px; background: none; border: 0; cursor: pointer;
+  color: var(--ivory); font: italic 400 19px Georgia, "Times New Roman", serif; letter-spacing: .5px;
+  transition: color .3s;
+}
+.enter::after {
+  content: ""; position: absolute; left: 4px; right: 4px; bottom: 3px; height: 1px; background: var(--accent);
+  transform: scaleX(.3); transform-origin: left; transition: transform .45s cubic-bezier(.2, .7, .2, 1);
+}
+.enter:hover, .enter:focus-visible { color: var(--accent); }
+.enter:hover::after, .enter:focus-visible::after { transform: scaleX(1); }
+.enter .arrow { display: inline-block; margin-left: 8px; transition: transform .35s; }
+.enter:hover .arrow, .enter:focus-visible .arrow { transform: translateX(5px); }
+.enter:focus-visible, .skip:focus-visible, .replay-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.intro.ready .invite { visibility: visible; opacity: 1; animation: inviteIn 1.2s ease-out backwards; }
+.intro.leaving .invite { visibility: visible; opacity: 0; pointer-events: none; animation: inviteOut .5s ease backwards; }
+.intro.leaving .skip { opacity: 0; pointer-events: none; transition: opacity .4s; }
+@keyframes inviteIn  { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes inviteOut { from { opacity: 1; } to { opacity: 0; } }
+
+.skip {
+  position: absolute; left: max(18px, env(safe-area-inset-left)); bottom: max(18px, env(safe-area-inset-bottom));
+  padding: 10px 8px; background: none; border: 0; cursor: pointer;
+  font-family: inherit; font-size: 13px; letter-spacing: .08em; color: var(--muted); transition: color .25s;
+}
+.skip:hover { color: var(--ivory); }
+
+/* Pixel transition canvas */
+#fx { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 50; pointer-events: none; display: none; }
+#fx.on { display: block; }
+
+/* Sound: icon only, bottom right */
+.sound {
+  position: fixed; z-index: 60; right: max(18px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom));
+  width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; cursor: pointer;
+  color: var(--ivory); background: rgba(31, 33, 36, .65); border: 1px solid rgba(243, 237, 225, .3);
+  transition: border-color .25s, color .25s;
+}
+.sound:hover, .sound[data-on="true"] { border-color: var(--accent); color: var(--accent); }
+.sound:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.ico { width: 18px; height: 18px; }
+.sound .waves, .sound .muted-x { transition: opacity .25s; }
+.sound[data-on="true"] .muted-x { opacity: 0; }
+.sound[data-on="false"] .waves { opacity: 0; }
+
+/* ============ HOMEPAGE ============ */
+:root { --panel: #26292c; --sage: #9aa896; --line: rgba(243, 237, 225, .14); --alert: #e0a38c; }
+html { background: var(--bg); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+a { color: inherit; }
+a:focus-visible, summary:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.skip-link { position: absolute; left: 12px; top: -60px; z-index: 100; padding: 10px 14px; border-radius: 3px; background: var(--ivory); color: var(--bg); }
+.skip-link:focus { top: 12px; }
+.wrap { width: min(1080px, 100% - 48px); margin-inline: auto; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.15; }
+h2 { font-size: clamp(28px, 4vw, 44px); margin-bottom: 20px; max-width: 22ch; }
+h3 { font-size: 24px; margin-bottom: 8px; }
+.muted, .lead { color: var(--muted); }
+.lead { max-width: 60ch; font-size: clamp(17px, 2vw, 19px); }
+.sec { padding: clamp(64px, 10vw, 116px) 0; border-top: 1px solid var(--line); scroll-margin-top: 56px; }
+.alt { background: var(--panel); }
+.eyebrow { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: var(--accent); }
+.eyebrow::before { content: ""; width: 8px; height: 8px; background: var(--accent); }
+.btn { display: inline-block; padding: 14px 26px; border: 1px solid var(--ivory); border-radius: 3px; text-decoration: none; font: inherit; font-weight: 500; cursor: pointer; transition: background .25s, color .25s, border-color .25s; }
+.btn-primary { background: var(--ivory); color: var(--bg); }
+.btn-primary:hover { background: var(--accent); border-color: var(--accent); }
+.btn-ghost { background: none; color: var(--ivory); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+.link { color: var(--accent); text-underline-offset: 4px; }
+.ph { margin-left: 8px; padding: 2px 6px; border: 1px solid var(--sage); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--sage); }
+
+/* Header + mobile navigation */
+.site-header { position: sticky; top: 0; z-index: 20; background: rgba(31, 33, 36, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 12px 0; }
+.brand { text-decoration: none; font-weight: 500; letter-spacing: .2em; font-size: 14px; }
+.brand span { color: var(--accent); }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.nav a { padding: 6px 0; color: var(--muted); text-decoration: none; font-size: 15px; border-bottom: 1px solid transparent; }
+.nav a:hover, .nav a[aria-current] { color: var(--ivory); border-bottom-color: var(--accent); }
+.nav-toggle { display: none; align-items: center; gap: 8px; padding: 8px 0; background: none; border: 0; color: var(--ivory); font: inherit; font-size: 15px; cursor: pointer; }
+@media (max-width: 760px) {
+  .js-nav .nav-toggle { display: inline-flex; }
+  .js-nav .nav { display: none; flex-direction: column; width: 100%; padding-bottom: 12px; }
+  .js-nav .nav.open { display: flex; }
+  .js-nav .nav a { padding: 12px 0; border-bottom: 1px solid var(--line); }
+}
+
+/* Hero */
+.hero { border-top: 0; position: relative; overflow: hidden; padding-top: clamp(56px, 11vw, 140px); }
+.hero h1 { font-size: clamp(36px, 6vw, 68px); max-width: 17ch; }
+.hero h1:focus { outline: none; }
+.hero .lead { margin-top: 24px; }
+.hero .where { margin-top: 28px; font-size: 14px; color: var(--muted); }
+.motif { position: absolute; right: max(4vw, 16px); top: 50%; width: clamp(140px, 28vw, 340px); transform: translateY(-50%); opacity: .2; pointer-events: none; }
+.hero .wrap { position: relative; }
+
+/* Pillars */
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 32px; align-items: start; margin-top: 48px; }
+.pillar { border-top: 2px solid var(--accent); padding-top: 22px; }
+.pillar summary { list-style: none; cursor: pointer; }
+.pillar summary::-webkit-details-marker { display: none; }
+.pillar p { color: var(--muted); }
+.more { display: inline-block; margin-top: 14px; font-size: 14px; letter-spacing: .06em; color: var(--accent); }
+.more::after { content: " +"; }
+.pillar[open] .more::after { content: " \2212"; }
+.pillar ul { margin-top: 16px; padding-left: 18px; color: var(--muted); }
+.pillar li { margin-bottom: 6px; }
+.pillar .extra { margin-top: 14px; font-size: 15px; }
+.tech { margin-top: 56px; padding-left: 20px; border-left: 2px solid var(--sage); max-width: 72ch; color: var(--muted); }
+.tech strong { color: var(--ivory); font-weight: 500; }
+@media (max-width: 860px) { .pillars { grid-template-columns: 1fr; } }
+
+/* Affiliate websites */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.split p + p { margin-top: 14px; }
+.steps { list-style: none; padding: 0; counter-reset: step; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 36px 1fr; padding: 14px 0; border-top: 1px solid var(--line); color: var(--muted); }
+.steps li::before { content: counter(step); color: var(--accent); font-family: Georgia, serif; font-size: 20px; }
+.note { margin-top: 40px; padding: 20px 24px; border-left: 2px solid var(--sage); background: rgba(154, 168, 150, .08); color: var(--muted); max-width: 72ch; }
+.note strong { color: var(--ivory); font-weight: 500; }
+@media (max-width: 860px) { .split { grid-template-columns: 1fr; gap: 32px; } }
+
+/* Tools + work: grids of repeatable cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 24px; margin-top: 44px; }
+.card { display: flex; flex-direction: column; gap: 10px; padding: 24px; border: 1px solid var(--line); border-radius: 2px; }
+.card p { color: var(--muted); }
+.card .for { font-size: 15px; }
+.card .for b { color: var(--sage); font-weight: 500; }
+.card .link, .card .soon { margin-top: auto; padding-top: 8px; }
+.soon { font-size: 14px; color: var(--muted); }
+.disclose { font-size: 13px; color: var(--muted); }
+.tag { align-self: flex-start; padding: 3px 8px; border: 1px solid var(--sage); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--sage); }
+.shot { aspect-ratio: 16 / 10; border: 1px solid var(--line); background: var(--bg); }
+.shot svg { width: 100%; height: 100%; display: block; }
+.shot .f { fill: rgba(243, 237, 225, .16); } .shot .a { fill: var(--accent); } .shot .l { fill: none; stroke: rgba(243, 237, 225, .35); stroke-width: 1; }
+button.link { background: none; border: 0; font: inherit; text-align: left; cursor: pointer; text-decoration: underline; }
+
+/* About */
+.about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: start; }
+.about .body p { margin-bottom: 18px; color: var(--muted); max-width: 62ch; }
+.about .body p:last-child { color: var(--ivory); font-family: Georgia, serif; font-size: 20px; }
+.duo { margin-top: 32px; width: 120px; color: var(--accent); }
+@media (max-width: 860px) { .about { grid-template-columns: 1fr; gap: 24px; } }
+
+/* Insights + FAQ */
+.topics { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin-top: 28px; }
+.topics li { padding: 8px 14px; border: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.articles { list-style: none; padding: 0; margin-top: 36px; }
+.articles .empty { padding: 24px; border: 1px dashed var(--line); color: var(--muted); }
+.faq details { padding: 18px 0; border-top: 1px solid var(--line); }
+.faq details:last-child { border-bottom: 1px solid var(--line); }
+.faq summary { cursor: pointer; font-family: Georgia, serif; font-size: 19px; }
+.faq p { margin-top: 10px; color: var(--muted); max-width: 64ch; }
+
+/* Contact form */
+.contact { display: grid; grid-template-columns: 7fr 5fr; gap: 56px; align-items: start; }
+label { display: block; margin: 18px 0 6px; font-size: 14px; }
+input, select, textarea { width: 100%; padding: 12px; border: 1px solid rgba(243, 237, 225, .3); border-radius: 2px; background: transparent; color: var(--ivory); font: inherit; }
+select option { background: var(--panel); color: var(--ivory); }
+textarea { min-height: 130px; resize: vertical; }
+[aria-invalid="true"] { border-color: var(--alert); }
+.err { min-height: 1.2em; margin-top: 4px; font-size: 13px; color: var(--alert); }
+.status { margin-top: 16px; color: var(--sage); }
+.direct a { display: inline-block; margin: 4px 0; font: italic 400 clamp(20px, 3vw, 26px) Georgia, serif; text-underline-offset: 6px; text-decoration-color: var(--accent); }
+.direct p { margin-bottom: 20px; }
+@media (max-width: 860px) { .contact { grid-template-columns: 1fr; gap: 40px; } }
+
+/* Footer */
+.foot { border-top: 1px solid var(--line); padding: 48px 0 96px; color: var(--muted); font-size: 15px; }
+.foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
+.foot-logo { display: flex; align-items: center; gap: 12px; color: var(--ivory); }
+.foot-logo svg { width: 60px; height: auto; }
+.foot ul { list-style: none; padding: 0; } .foot li { margin-bottom: 8px; }
+.foot a { text-decoration: none; } .foot a:hover { color: var(--ivory); }
+.foot h2 { font: 500 12px sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+.legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; }
+.replay-link { padding: 4px; background: none; border: 0; font: inherit; color: var(--muted); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.replay-link:hover { color: var(--ivory); }
+@media (max-width: 760px) { .foot-grid { grid-template-columns: 1fr; } }
+
+/* Reduced motion: show the finished logo immediately */
+@media (prefers-reduced-motion: reduce) {
+  .solid, .pix rect, .word, .tag { opacity: 1 !important; }
+  .pix rect { fill: var(--accent) !important; }
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ 4. INTRO: logo reveal + invitation (your original SVG, wrapped) ============ -->
+<section class="intro" id="intro" aria-label="Introduction">
+  <svg class="logo" id="stage" viewBox="0 0 640 320" role="img"
+       aria-label="Pair and Pixel. Two minds. One digital vision.">
+    <g class="mark">
+      <!-- First P: solid geometric letter, 110 x 138 -->
+      <g class="mv" id="p1Move"><g transform="translate(195 30)">
+        <path class="solid" d="M0 0 H69 A41 41 0 0 1 69 82 H26 V138 H0 Z
+                                M26 26 H69 A15 15 0 0 1 69 56 H26 Z"/>
+      </g></g>
+      <!-- Second P: squares generated from PIXEL_MAP in the script -->
+      <g class="mv" id="p2Move"><g transform="translate(335 30)" class="pix" id="pixels"></g></g>
+    </g>
+    <text class="word" x="326" y="248">PAIR <tspan class="amp">&amp;</tspan> PIXEL</text>
+    <text class="tag" x="320" y="286">Two minds. One digital vision.</text>
+  </svg>
+
+  <div class="invite" id="invite">
+    <p class="invite-line">WHERE IDEAS TAKE SHAPE.</p>
+    <button class="enter" id="enter" type="button"><span>Enter Pair &amp; Pixel</span> <span class="arrow" aria-hidden="true">&rarr;</span></button>
+  </div>
+  <button class="skip" id="skip" type="button">Skip intro</button>
+</section>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- ============ HOMEPAGE (real content, loads underneath the intro) ============ -->
+<div id="site">
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Pair and Pixel, back to top">PAIR <span>&amp;</span> PIXEL</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#home">Home</a><a href="#what-we-do">What We Do</a><a href="#our-work">Our Work</a>
+        <a href="#about">About Us</a><a href="#insights">Insights</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO -->
+    <section class="sec hero" id="home" aria-labelledby="hero-title">
+      <svg class="motif" id="heroMark" viewBox="0 0 110 138" aria-hidden="true"></svg>
+      <div class="wrap">
+        <p class="eyebrow">Digital Solutions &amp; Support Studio</p>
+        <h1 id="hero-title" tabindex="-1">Your digital partner for building, running and growing online.</h1>
+        <p class="lead">From websites and applications to technical support and digital opportunities, we help individuals and businesses turn ideas into practical digital solutions.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#what-we-do">Explore What We Do</a>
+          <a class="btn btn-ghost" href="#contact">Let&rsquo;s Talk</a>
+        </div>
+        <p class="where">Two minds. One digital vision. A husband-and-wife studio focused on South African clients, and happy to work with people elsewhere too.</p>
+      </div>
+    </section>
+
+    <!-- 2. WHAT WE DO -->
+    <section class="sec alt" id="what-we-do" aria-labelledby="wwd-title"><div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2 id="wwd-title">Digital solutions, made practical.</h2>
+      <p class="lead">Every idea has different needs. Whether you&rsquo;re starting from scratch, improving an existing business or exploring what&rsquo;s possible online, we&rsquo;re here to help you find the right digital solution.</p>
+
+      <div class="pillars">
+        <details class="pillar" id="build">
+          <summary><h3>Build</h3><p>Websites, applications and digital experiences designed around your needs.</p><span class="more">What&rsquo;s included</span></summary>
+          <ul>
+            <li>Custom business websites</li><li>Landing pages</li><li>Website redesigns and improvements</li>
+            <li>Web applications</li><li>Custom digital experiences</li><li>Client-specific app development</li>
+          </ul>
+        </details>
+        <details class="pillar" id="support">
+          <summary><h3>Set up &amp; Support</h3><p>Technical assistance, software setup, onboarding and practical digital support.</p><span class="more">What&rsquo;s included</span></summary>
+          <ul>
+            <li>Basic IT and technical support</li><li>Troubleshooting and digital assistance</li><li>Business software setup</li>
+            <li>Digital onboarding</li><li>Website and platform setup</li><li>Software configuration</li>
+            <li>Platform integrations where appropriate</li><li>Guidance with digital tools and systems</li>
+            <li><a class="link" href="#affiliate-websites">Ready-to-Launch Affiliate Websites</a></li>
+          </ul>
+          <p class="extra">You don&rsquo;t need a website project to talk to us. If something digital isn&rsquo;t working, or you aren&rsquo;t sure where to start, get in touch.</p>
+        </details>
+        <details class="pillar" id="grow">
+          <summary><h3>Grow &amp; Explore</h3><p>Digital tools, affiliate opportunities, resources and guidance to help you discover what&rsquo;s possible online.</p><span class="more">What&rsquo;s included</span></summary>
+          <ul>
+            <li>Recommended website-building platforms</li><li>Recommended app-building tools such as Lovable</li>
+            <li>Software and digital platform recommendations</li><li>Affiliate opportunities</li>
+            <li>Digital resources and products</li><li>Helpful guides and educational content</li>
+            <li>Future courses and learning opportunities (not yet available)</li>
+          </ul>
+          <p class="extra">Some recommendations include affiliate links. We always say so. See our <a class="link" href="#disclosure">affiliate disclosure</a>.</p>
+        </details>
+      </div>
+
+      <div class="tech">
+        <p><strong>We&rsquo;re platform independent.</strong> Depending on the project we might use Systeme.io, custom HTML, CSS and JavaScript, GitHub, Vercel, Lovable or other suitable tools. We assess each project and recommend what fits. If a platform has its own subscription, you create and own the account and cover any platform fees. We hand over access and help you understand how to manage it.</p>
+      </div>
+    </div></section>
+
+    <!-- 3. READY-TO-LAUNCH AFFILIATE WEBSITES -->
+    <section class="sec" id="affiliate-websites" aria-labelledby="aff-title"><div class="wrap">
+      <p class="eyebrow">Ready-to-Launch Affiliate Websites</p>
+      <div class="split">
+        <div>
+          <h2 id="aff-title">A starting point for your online journey.</h2>
+          <p class="lead">Interested in affiliate marketing but unsure where to begin?</p>
+          <p class="muted">We create ready-to-launch niche websites built around affiliate programmes, giving you a starting point to build your online presence.</p>
+          <p class="muted">Choose an opportunity that interests you, complete the affiliate programme registration and we&rsquo;ll guide you through the setup. From there, you can focus on creating useful content, growing your audience and promoting your affiliate links.</p>
+          <div class="actions"><a class="btn btn-primary" href="#contact" data-service="Ready-to-Launch Affiliate Website">Explore Affiliate Website Opportunities</a></div>
+        </div>
+        <ol class="steps" aria-label="How it works">
+          <li>You choose a niche or affiliate opportunity that interests you.</li>
+          <li>You purchase the prepared website.</li>
+          <li>You sign up for the relevant affiliate programme.</li>
+          <li>We guide you through the necessary setup.</li>
+          <li>You receive the website and begin creating content around your niche.</li>
+          <li>You promote your own affiliate links and work on attracting your own audience.</li>
+        </ol>
+      </div>
+      <p class="note"><strong>Good to know.</strong> The website is a starting point. You are responsible for creating content, marketing, attracting visitors and building your audience. We can&rsquo;t promise income, sales or any particular result, and these are not established income-generating businesses. Affiliate programmes have their own terms, and you sign up for your own account.</p>
+    </div></section>
+
+    <!-- 4. TOOLS WE RECOMMEND. To add a tool, copy one <article class="card"> block. -->
+    <section class="sec alt" id="tools" aria-labelledby="tools-title"><div class="wrap">
+      <p class="eyebrow">Tools we recommend</p>
+      <h2 id="tools-title">The right tools can change how you build.</h2>
+      <p class="lead">Discover digital platforms and tools we recommend for building websites, applications and online businesses.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Systeme.io</h3>
+          <p>An all-in-one platform for building websites, sales funnels, email lists and online courses.</p>
+          <p class="for"><b>Useful for:</b> small businesses and entrepreneurs who want pages, email and sales tools in one place.</p>
+          <!-- PLACEHOLDER: replace the href with your Systeme.io affiliate link -->
+          <a class="link" href="https://systeme.io" rel="sponsored noopener" target="_blank">Visit Systeme.io (opens in a new tab)</a>
+          <p class="disclose">Affiliate link: we may earn a commission if you sign up through it.</p>
+        </article>
+        <article class="card">
+          <h3>Lovable</h3>
+          <p>An AI app builder that turns written descriptions into working web apps.</p>
+          <p class="for"><b>Useful for:</b> founders and makers who want to test an app idea without writing all the code themselves.</p>
+          <!-- PLACEHOLDER: replace the href with your Lovable affiliate link -->
+          <a class="link" href="https://lovable.dev" rel="sponsored noopener" target="_blank">Visit Lovable (opens in a new tab)</a>
+          <p class="disclose">Affiliate link: we may earn a commission if you sign up through it.</p>
+        </article>
+      </div>
+      <p class="muted" id="disclosure" style="margin-top:32px;max-width:72ch"><strong style="color:var(--ivory);font-weight:500">Affiliate disclosure.</strong> Some links on this site are affiliate links. If you sign up or buy through them, Pair &amp; Pixel may earn a commission. We only recommend tools we believe are useful. When you sign up for a platform you create your own account and are responsible for its fees and terms.</p>
+    </div></section>
+
+    <!-- 5. OUR WORK. To add a project, copy one <article class="card"> block. -->
+    <section class="sec" id="our-work" aria-labelledby="work-title"><div class="wrap">
+      <p class="eyebrow">Our work</p>
+      <h2 id="work-title">Ideas brought to life.</h2>
+      <p class="lead">A look at the websites, applications and digital experiences we&rsquo;re building.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="shot"><svg viewBox="0 0 160 100" role="img" aria-label="Preview of the Pair and Pixel logo with a solid P beside a pixel P"><path class="f" d="M30 20h26a14 14 0 0 1 0 28H40v32H30z"/><rect class="a" x="86" y="20" width="9" height="9"/><rect class="a" x="97" y="20" width="9" height="9"/><rect class="a" x="86" y="31" width="9" height="9"/><rect class="a" x="108" y="31" width="9" height="9"/><rect class="a" x="86" y="42" width="9" height="9"/><rect class="a" x="97" y="42" width="9" height="9"/><rect class="a" x="86" y="53" width="9" height="9"/><rect class="a" x="86" y="64" width="9" height="9"/></svg></div>
+          <span class="tag">Digital experience</span>
+          <h3>The Pair &amp; Pixel intro</h3>
+          <p>The animated logo introduction on this site, built with HTML, CSS, SVG, canvas and generated sound.</p>
+          <button class="link" type="button" data-replay>Replay the intro</button>
+        </article>
+        <article class="card">
+          <div class="shot"><svg viewBox="0 0 160 100" role="img" aria-label="Wireframe preview of a website concept"><rect class="l" x="12" y="10" width="136" height="80"/><rect class="f" x="20" y="18" width="40" height="6"/><rect class="a" x="20" y="36" width="70" height="10"/><rect class="f" x="20" y="52" width="50" height="5"/><rect class="f" x="20" y="68" width="34" height="14"/><rect class="f" x="60" y="68" width="34" height="14"/><rect class="f" x="100" y="68" width="40" height="14"/></svg></div>
+          <span class="tag">Concept</span>
+          <h3>Website project</h3>
+          <p>Space for a website we have built. Details and a live demo link will be added here.</p>
+          <span class="soon">Demo coming soon</span>
+        </article>
+        <article class="card">
+          <div class="shot"><svg viewBox="0 0 160 100" role="img" aria-label="Wireframe preview of an application demo"><rect class="l" x="12" y="10" width="136" height="80"/><rect class="f" x="18" y="16" width="26" height="68"/><rect class="a" x="52" y="18" width="30" height="30"/><rect class="f" x="88" y="18" width="52" height="30"/><rect class="f" x="52" y="56" width="88" height="10"/><rect class="f" x="52" y="72" width="60" height="10"/></svg></div>
+          <span class="tag">Concept</span>
+          <h3>Application demo</h3>
+          <p>Space for a web application or demo hosted on Vercel or another platform.</p>
+          <span class="soon">Demo coming soon</span>
+        </article>
+      </div>
+      <p class="muted" style="margin-top:28px">Case studies will be added here as projects are completed.</p>
+    </div></section>
+
+    <!-- 6. ABOUT US -->
+    <section class="sec alt" id="about" aria-labelledby="about-title"><div class="wrap about">
+      <div>
+        <p class="eyebrow">About us</p>
+        <h2 id="about-title">Two minds. One shared vision.</h2>
+        <!-- A founders' photo or understated visual can replace this pixel motif later -->
+        <svg class="duo" viewBox="0 0 60 30" aria-hidden="true"><rect x="0" y="0" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><rect x="32" y="0" width="12" height="12"/><rect x="46" y="0" width="12" height="12"/><rect x="32" y="14" width="12" height="12"/></g></svg>
+      </div>
+      <div class="body">
+        <p>Pair &amp; Pixel began with a simple idea: to build something together while helping others find their place in an increasingly digital world.</p>
+        <p>We&rsquo;re a husband-and-wife team bringing our individual strengths, ideas and perspectives together to create practical digital solutions.</p>
+        <p>We believe the digital world should feel less overwhelming and more accessible. Whether you&rsquo;re a business looking to establish your online presence, an entrepreneur with an idea waiting to take shape, or someone who simply needs a little guidance with technology, we&rsquo;re here to help make the process easier.</p>
+        <p>From building websites and applications to setting up digital tools, providing technical support and exploring new online opportunities, our approach is simple: understand what you need, find the right solution and help you take the next step.</p>
+        <p>We&rsquo;re not here to make things unnecessarily complicated. We&rsquo;re here to build, learn, solve problems and grow alongside the people we work with.</p>
+        <p>At Pair &amp; Pixel, we believe every great digital idea deserves the opportunity to take shape.</p>
+      </div>
+    </div></section>
+
+    <!-- 7. INSIGHTS. To publish an article, replace the "empty" list item with <li><article>...</article></li> -->
+    <section class="sec" id="insights" aria-labelledby="ins-title"><div class="wrap">
+      <p class="eyebrow">Insights</p>
+      <h2 id="ins-title">A little more digital know-how.</h2>
+      <p class="lead">Practical ideas, helpful guides and insights to make the digital world easier to understand.</p>
+      <h3 style="font-size:18px;margin-top:32px">What we&rsquo;ll be writing about</h3>
+      <ul class="topics">
+        <li>Building an online presence</li><li>Websites and applications</li><li>Digital tools and software</li>
+        <li>Online business opportunities</li><li>Affiliate marketing</li><li>Practical technology guidance</li>
+      </ul>
+      <ul class="articles" id="articles"><li class="empty">Our first articles are on the way.</li></ul>
+    </div></section>
+
+    <section class="sec alt faq" id="faq" aria-labelledby="faq-title"><div class="wrap">
+      <h2 id="faq-title">Common questions</h2>
+      <details><summary>Who is Pair &amp; Pixel for?</summary><p>Individuals, entrepreneurs and businesses, from small businesses to larger organisations, who want to build, set up, manage or grow their online presence.</p></details>
+      <details><summary>Where do you work?</summary><p>We&rsquo;re focusing on South African clients first. Our digital services are online, so we&rsquo;re also happy to hear from people elsewhere.</p></details>
+      <details><summary>Do I have to use Systeme.io?</summary><p>No. We&rsquo;re platform independent and choose the right tools for each project, which may include Systeme.io, custom code, GitHub, Vercel, Lovable or others.</p></details>
+      <details><summary>Will a Ready-to-Launch Affiliate Website make me money?</summary><p>We can&rsquo;t promise income, sales or any outcome. The website is a starting point. You create the content, do the marketing and build your own audience.</p></details>
+      <details><summary>Do you earn money from the tools you recommend?</summary><p>Some recommendations may include affiliate links, which means we may earn a commission. We say so wherever it applies.</p></details>
+    </div></section>
+
+    <!-- 8. CONTACT. PLACEHOLDERS: set data-email on the form and the WhatsApp number in the link below. -->
+    <section class="sec" id="contact" aria-labelledby="contact-title"><div class="wrap contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Have an idea? Let&rsquo;s make it happen.</h2>
+        <p class="lead">Whether you need a website, technical assistance, help setting up your digital tools or simply want to explore an idea, we&rsquo;d love to hear from you.</p>
+        <form id="enquiry" novalidate data-email="hello@your-domain.example">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><div class="err" id="e-name"></div>
+          <label for="f-email">Email address</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><div class="err" id="e-email"></div>
+          <label for="f-service">Type of service</label>
+          <select id="f-service" name="service" required aria-describedby="e-service">
+            <option value="">Choose one</option>
+            <option>Build (website, app or digital experience)</option>
+            <option>Set up &amp; Support</option>
+            <option>Grow &amp; Explore (tools and guidance)</option>
+            <option>Ready-to-Launch Affiliate Website</option>
+            <option>Not sure yet</option>
+          </select><div class="err" id="e-service"></div>
+          <label for="f-msg">Tell us a little about your project or enquiry</label>
+          <textarea id="f-msg" name="message" required aria-describedby="e-msg"></textarea><div class="err" id="e-msg"></div>
+          <button class="btn btn-primary" type="submit">Send enquiry</button>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="direct">
+        <h3>Prefer to message us?</h3>
+        <p><a href="https://wa.me/27000000000" target="_blank" rel="noopener">WhatsApp us</a><span class="ph">placeholder number</span></p>
+        <p><a href="mailto:hello@your-domain.example">hello@your-domain.example</a><span class="ph">placeholder</span></p>
+        <p class="muted">Focused on South African clients. Happy to hear from you wherever you are.</p>
+      </div>
+    </div></section>
+  </main>
+
+  <footer class="foot"><div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="foot-logo" href="#home" aria-label="Pair and Pixel, back to top">
+          <svg id="footMark" viewBox="0 0 250 138" aria-hidden="true"></svg><span class="brand">PAIR <span>&amp;</span> PIXEL</span>
+        </a>
+        <p style="margin-top:14px;font-style:italic;font-family:Georgia,serif">Two minds. One digital vision.</p>
+        <p style="margin-top:6px">Where ideas take shape.</p>
+      </div>
+      <div><h2>Explore</h2><ul>
+        <li><a href="#what-we-do">What We Do</a></li><li><a href="#affiliate-websites">Affiliate Websites</a></li><li><a href="#our-work">Our Work</a></li>
+        <li><a href="#about">About Us</a></li><li><a href="#insights">Insights</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h2>Get in touch</h2><ul>
+        <li><a href="mailto:hello@your-domain.example">hello@your-domain.example</a> <span class="ph">placeholder</span></li>
+        <li><a href="https://wa.me/27000000000" target="_blank" rel="noopener">WhatsApp</a> <span class="ph">placeholder</span></li>
+        <!-- Social links, privacy policy and terms: add here when available -->
+        <li><a href="#disclosure">Affiliate disclosure</a></li></ul></div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Pair &amp; Pixel. Focused on South Africa, open to the world.</span><button class="replay-link" id="replayIntro" type="button">Replay intro</button></div>
+  </div></footer>
+</div>
+
+<button class="sound" id="sound" type="button" data-on="false" aria-label="Sound" aria-pressed="false">
+  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+    <g class="waves" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M16 8.5a5 5 0 0 1 0 7"/><path d="M18.5 6a8.5 8.5 0 0 1 0 12"/>
+    </g>
+    <g class="muted-x" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M16.5 9.5l5 5"/><path d="M21.5 9.5l-5 5"/>
+    </g>
+  </svg>
+</button>
+
+<script>
+/* ============ 5. EDIT THE PIXEL P HERE ============
+   Each X is one square. Keep it 8 columns x 10 rows so it matches the solid P. */
+const PIXEL_MAP = [
+  "XXXXXX..",
+  "XXXXXXX.",
+  "XX...XXX",
+  "XX...XXX",
+  "XXXXXXX.",
+  "XXXXXX..",
+  "XX......",
+  "XX......",
+  "XX......",
+  "XX......"
+];
+const CELL = 12;   // square size
+const GAP  = 2;    // space between squares (CELL + GAP = pitch)
+
+/* ============ 6. TIMING (seconds, total about 8.4s) ============ */
+const TIMING = {
+  appearStart: 0.4,  appearStagger: 0.04,   // pixels pop in one by one
+  solidAt: 2.6,      solidDur: 1.2,         // solid P fades in
+  assembleAt: 4.0,   assembleStagger: 0.025,// pixels fly into place
+  settleAt: 6.0,                            // monogram settles
+  wordAt: 6.4,                              // PAIR & PIXEL
+  tagAt: 7.4                                // tagline
+};
+
+/* ---------- build the pixel squares ---------- */
+const svgNS = "http://www.w3.org/2000/svg";
+const root = document.documentElement;
+const stage = document.getElementById("stage");
+const group = document.getElementById("pixels");
+const pitch = CELL + GAP;
+
+// seeded random so the scatter is the same every replay
+let seed = 7;
+const rand = () => {
+  seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+  let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+  return ((t ^ t >>> 14) >>> 0) / 4294967296;
+};
+
+const cells = [];
+PIXEL_MAP.forEach((row, r) => [...row].forEach((ch, c) => { if (ch === "X") cells.push({ r, c }); }));
+
+// random order for the "appear" phase
+const order = cells.map((_, i) => i).sort(() => rand() - .5);
+
+cells.forEach((cell, i) => {
+  const x = cell.c * pitch, y = cell.r * pitch;
+  // scattered start point inside the viewBox (absolute), converted to an offset
+  const absX = 40 + rand() * 560, absY = 20 + rand() * 190;
+  const sx = absX - (335 + x), sy = absY - (30 + y);
+
+  const g = document.createElementNS(svgNS, "g");
+  g.style.setProperty("--sx", sx.toFixed(1) + "px");
+  g.style.setProperty("--sy", sy.toFixed(1) + "px");
+  g.style.setProperty("--assemble", (TIMING.assembleAt + i * TIMING.assembleStagger).toFixed(3) + "s");
+
+  const rect = document.createElementNS(svgNS, "rect");
+  rect.setAttribute("x", x); rect.setAttribute("y", y);
+  rect.setAttribute("width", CELL); rect.setAttribute("height", CELL);
+  rect.setAttribute("rx", 1.5);
+  rect.style.setProperty("--appear", (TIMING.appearStart + order[i] * TIMING.appearStagger).toFixed(3) + "s");
+  rect.style.setProperty("--assemble", (TIMING.assembleAt + i * TIMING.assembleStagger).toFixed(3) + "s");
+
+  g.appendChild(rect);
+  group.appendChild(g);
+});
+
+// pass timings to CSS
+root.style.setProperty("--solid-at", TIMING.solidAt + "s");
+root.style.setProperty("--solid-dur", TIMING.solidDur + "s");
+root.style.setProperty("--settle-at", TIMING.settleAt + "s");
+root.style.setProperty("--word-at", TIMING.wordAt + "s");
+root.style.setProperty("--tag-at", TIMING.tagAt + "s");
+
+/* ============ 7. SOUND DESIGN ============
+   Generated live with the Web Audio API (no audio files).
+   Key of D major. Levels are deliberately low; raise them to taste. */
+const SOUND = {
+  volume: 0.8,      // overall level (0 to 1)
+  offset: 0.05,     // nudge audio earlier/later against the visuals (seconds)
+  ambient: 0.045,   // soft opening tone
+  click: 0.03,      // digital clicks while pixels land
+  clickEvery: 2,    // 1 = a click for every square, 2 = every second square
+  clickLag: 1.0,    // seconds after a square starts moving that it lands
+  chime: 0.06,      // monogram complete
+  rise: 0.03,       // PAIR & PIXEL rising sweep
+  final: 0.05,      // closing note on the tagline
+  reverb: 0.4       // amount of soft room tail
+};
+const CLICK_SCALE = [1174.66, 1318.51, 1479.98, 1760, 1975.53, 2349.32]; // D pentatonic
+
+let ctx = null, master = null, reverb = null, noiseBuf = null, session = null;
+let soundOn = false;
+
+function initAudio() {
+  if (ctx) return ctx;
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (!AC) return null;
+  ctx = new AC();
+  const comp = ctx.createDynamicsCompressor();
+  comp.threshold.value = -24; comp.ratio.value = 3; comp.knee.value = 20;
+  master = ctx.createGain(); master.gain.value = SOUND.volume;
+  master.connect(comp); comp.connect(ctx.destination);
+
+  // generated room impulse for a soft tail
+  const len = Math.floor(ctx.sampleRate * 2.4);
+  const ir = ctx.createBuffer(2, len, ctx.sampleRate);
+  for (let ch = 0; ch < 2; ch++) {
+    const d = ir.getChannelData(ch);
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3);
+  }
+  reverb = ctx.createConvolver(); reverb.buffer = ir; reverb.connect(master);
+
+  // looping noise for the rising sweep
+  noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
+  const n = noiseBuf.getChannelData(0);
+  for (let i = 0; i < n.length; i++) n[i] = Math.random() * 2 - 1;
+  return ctx;
+}
+
+function newSession() {
+  const s = { dry: ctx.createGain(), wet: ctx.createGain() };
+  s.dry.connect(master); s.wet.connect(reverb);
+  return s;
+}
+
+function stopSound() {
+  if (!session) return;
+  const s = session; session = null;
+  const t = ctx.currentTime;
+  [s.dry, s.wet].forEach(g => {
+    g.gain.cancelScheduledValues(t);
+    g.gain.setValueAtTime(g.gain.value, t);
+    g.gain.linearRampToValueAtTime(0, t + 0.12);
+  });
+  setTimeout(() => { s.dry.disconnect(); s.wet.disconnect(); }, 250);
+}
+
+// route a node to the session output, with an optional reverb send
+function send(s, node, wet) {
+  node.connect(s.dry);
+  if (wet > 0) { const w = ctx.createGain(); w.gain.value = wet; node.connect(w); w.connect(s.wet); }
+}
+
+// one enveloped sine/triangle note
+function tone(s, o) {
+  const osc = ctx.createOscillator();
+  osc.type = o.type || "sine"; osc.frequency.value = o.freq; osc.detune.value = o.detune || 0;
+  const g = ctx.createGain(), a = o.attack || 0.01;
+  g.gain.setValueAtTime(0.0001, o.t);
+  g.gain.exponentialRampToValueAtTime(o.level, o.t + a);
+  g.gain.exponentialRampToValueAtTime(0.0001, o.t + a + o.decay);
+  osc.connect(g); send(s, g, o.wet || 0);
+  osc.start(o.t); osc.stop(o.t + a + o.decay + 0.05);
+}
+
+// soft bell: a few partials with different decay times
+function bell(s, freq, t, level, decay) {
+  [[1, 1, 1], [2.002, .4, .7], [2.76, .18, .45], [4.1, .07, .3]].forEach(([r, a, d]) =>
+    tone(s, { freq: freq * r, t, attack: .008, decay: decay * d, level: level * a, wet: SOUND.reverb }));
+}
+
+function ambient(s, t, dur) {
+  const lp = ctx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 700; lp.Q.value = .5;
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(SOUND.ambient, t + 1.6);
+  g.gain.setValueAtTime(SOUND.ambient, t + dur);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur + 1.5);
+  [[146.83, 0, 1], [220, 4, .8], [293.66, -3, .35]].forEach(([f, det, lvl]) => {
+    const o = ctx.createOscillator(); o.type = "sine"; o.frequency.value = f; o.detune.value = det;
+    const og = ctx.createGain(); og.gain.value = lvl;
+    o.connect(og); og.connect(lp); o.start(t); o.stop(t + dur + 1.6);
+  });
+  // very slow filter movement keeps the tone alive
+  const lfo = ctx.createOscillator(), lg = ctx.createGain();
+  lfo.frequency.value = .12; lg.gain.value = 140;
+  lfo.connect(lg); lg.connect(lp.frequency); lfo.start(t); lfo.stop(t + dur + 1.6);
+  lp.connect(g); send(s, g, .25);
+}
+
+function click(s, t, freq) {
+  const o = ctx.createOscillator(); o.type = "sine"; o.frequency.value = freq;
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(SOUND.click, t + .002);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + .05);
+  o.connect(g); send(s, g, .2); o.start(t); o.stop(t + .07);
+}
+
+function rise(s, t, dur) {
+  const src = ctx.createBufferSource(); src.buffer = noiseBuf; src.loop = true;
+  const bp = ctx.createBiquadFilter(); bp.type = "bandpass"; bp.Q.value = 1.4;
+  bp.frequency.setValueAtTime(500, t); bp.frequency.exponentialRampToValueAtTime(3200, t + dur);
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(SOUND.rise, t + dur * .75);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur + .25);
+  src.connect(bp); bp.connect(g); send(s, g, SOUND.reverb);
+  src.start(t); src.stop(t + dur + .3);
+
+  const o = ctx.createOscillator(); o.type = "sine";
+  o.frequency.setValueAtTime(293.66, t); o.frequency.exponentialRampToValueAtTime(587.33, t + dur);
+  const og = ctx.createGain();
+  og.gain.setValueAtTime(0.0001, t);
+  og.gain.exponentialRampToValueAtTime(SOUND.rise * 1.2, t + dur * .75);
+  og.gain.exponentialRampToValueAtTime(0.0001, t + dur + .25);
+  o.connect(og); send(s, og, SOUND.reverb); o.start(t); o.stop(t + dur + .3);
+}
+
+function startSound() {
+  if (!soundOn || !ctx) return;
+  stopSound();
+  const s = session = newSession();
+  const t0 = ctx.currentTime + SOUND.offset;
+
+  // 1. ambient tone from the first frame, fading out after the tagline
+  ambient(s, t0, TIMING.tagAt + 1.2);
+
+  // 2. clicks as the squares land
+  const picks = cells.map((_, i) => i).filter(i => i % SOUND.clickEvery === 0);
+  picks.forEach((i, k) => {
+    const f = CLICK_SCALE[Math.min(CLICK_SCALE.length - 1, Math.floor(k / picks.length * CLICK_SCALE.length))];
+    click(s, t0 + TIMING.assembleAt + i * TIMING.assembleStagger + SOUND.clickLag, f);
+  });
+
+  // 3. chime when the monogram is complete
+  const tc = t0 + TIMING.settleAt + .1;
+  bell(s, 587.33, tc, SOUND.chime, 3.2);
+  bell(s, 880, tc + .09, SOUND.chime * .55, 2.8);
+
+  // 4. gentle rise as PAIR & PIXEL appears
+  rise(s, t0 + TIMING.wordAt, 1.1);
+
+  // 5. soft closing note with the tagline
+  const tf = t0 + TIMING.tagAt;
+  tone(s, { freq: 880,  t: tf, attack: .06, decay: 3.4, level: SOUND.final,       wet: SOUND.reverb + .1 });
+  tone(s, { freq: 440,  t: tf, attack: .08, decay: 3.4, level: SOUND.final * .5,  wet: SOUND.reverb });
+  tone(s, { freq: 1760, t: tf + .05, attack: .1, decay: 2.4, level: SOUND.final * .15, wet: SOUND.reverb + .2 });
+}
+
+/* ---------- play + sound toggle ---------- */
+const soundBtn = document.getElementById("sound");
+
+function play() {
+  stage.classList.remove("play");
+  void stage.getBoundingClientRect(); // force reflow so animations restart
+  stage.classList.add("play");
+  startSound();
+}
+function resumeAudio() { return ctx && ctx.state !== "running" ? ctx.resume() : Promise.resolve(); }
+function showSound() {
+  soundBtn.dataset.on = String(soundOn);
+  soundBtn.setAttribute("aria-pressed", String(soundOn));
+}
+// small one-off sounds outside the main timeline (used by the transition)
+function sfx(fn) {
+  if (!soundOn || !ctx) return;
+  if (!session) session = newSession();
+  fn(session, ctx.currentTime + .02);
+}
+
+/* ============ 8. INTRO CONTROLLER ============
+   states: idle > playing > ready > transition > done  (replay returns to playing) */
+const intro = document.getElementById("intro");
+const site = document.getElementById("site");
+const enterBtn = document.getElementById("enter");
+const fx = document.getElementById("fx");
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+let state = "idle", readyTimer = 0;
+
+const markSeen = () => { try { localStorage.setItem("pp-intro-seen", "1"); } catch (e) {} };
+
+function setIntroActive(on) {
+  root.classList.toggle("has-intro", on);
+  site.inert = on;
+  if (on) site.setAttribute("aria-hidden", "true"); else site.removeAttribute("aria-hidden");
+}
+
+function startIntro() {
+  clearTimeout(readyTimer);
+  state = "playing";
+  intro.classList.remove("ready", "leaving", "locking", "fading", "gone");
+  stage.classList.remove("leaving", "lock", "burst");
+  fx.classList.remove("on");
+  setIntroActive(true);
+  window.scrollTo(0, 0);
+  play();
+  readyTimer = setTimeout(() => {
+    state = "ready";
+    intro.classList.add("ready");
+    enterBtn.focus({ preventScroll: true });
+  }, reduceMotion.matches ? 0 : (TIMING.tagAt + 1.3) * 1000);
+}
+
+function finishIntro() {
+  state = "done";
+  markSeen();
+  clearTimeout(readyTimer);
+  fx.classList.remove("on");
+  setIntroActive(false);
+  document.getElementById("hero-title").focus({ preventScroll: true });
+}
+
+function skipIntro() {                      // quick fade, no particles
+  if (state === "transition" || state === "done") return;
+  state = "transition";
+  stopSound();
+  intro.classList.add("fading");
+  setTimeout(finishIntro, reduceMotion.matches ? 0 : 520);
+}
+
+function enterSite() {                      // P + P lock together, then burst
+  if (state !== "ready") return;
+  if (reduceMotion.matches) return skipIntro();
+  state = "transition";
+  intro.classList.add("leaving", "locking");
+  stage.classList.add("leaving", "lock");
+  sfx((s, t) => { bell(s, 587.33, t + 1.0, SOUND.chime * .8, 2.4); rise(s, t + .2, 1.1); });
+  setTimeout(burst, 1800);
+}
+
+/* ============ 9. PIXEL TRANSITION (canvas) ============
+   The two Ps become ~3000 square particles. A grid of charcoal tiles covers the screen
+   and shrinks away from the centre outward, revealing the homepage underneath. */
+const inSolid = (x, y) => {                 // is a point inside the solid P (local 110 x 138)?
+  if (x < 26) return true;
+  if (y > 82) return false;
+  const outer = x <= 69 || Math.hypot(x - 69, y - 41) <= 41;
+  const inner = x <= 69 ? (y > 26 && y < 56) : Math.hypot(x - 69, y - 41) < 15;
+  return outer && !inner;
+};
+
+function buildParticles() {
+  const r = stage.getBoundingClientRect(), s = r.width / 640, k = 1.04; // k = lock scale
+  const X = [], Y = [], Z = [], st = 2;
+  const add = (vx, vy) => {
+    X.push(r.left + (320 + (vx - 320) * k) * s);
+    Y.push(r.top + (99 + (vy - 99) * k) * s);
+    Z.push(st * k * s + .6);
+  };
+  for (let y = 0; y < 138; y += st) for (let x = 0; x < 110; x += st) if (inSolid(x + 1, y + 1)) add(265 + x, 30 + y);
+  const n1 = X.length;                       // first P ends here
+  cells.forEach(({ r: row, c: col }) => {
+    for (let y = 0; y < CELL; y += st) for (let x = 0; x < CELL; x += st) add(265 + col * pitch + x, 30 + row * pitch + y);
+  });
+  return { X, Y, Z, n1, cx: r.left + 320 * s, cy: r.top + 99 * s };
+}
+
+function burst() {
+  const P = buildParticles(), n = P.X.length;
+  const W = innerWidth, H = innerHeight, dpr = Math.min(devicePixelRatio || 1, 2), diag = Math.hypot(W, H);
+  const css = getComputedStyle(root), BG = css.getPropertyValue("--bg").trim();
+  const COL = [css.getPropertyValue("--merged").trim(), css.getPropertyValue("--accent").trim()];
+  fx.width = W * dpr; fx.height = H * dpr;
+  const c = fx.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+  // particle motion: outward with drag, a little sideways drift, rippling out from the centre
+  const ang = new Float32Array(n), v0 = new Float32Array(n), dly = new Float32Array(n), ph = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const dx = P.X[i] - P.cx, dy = P.Y[i] - P.cy;
+    ang[i] = Math.atan2(dy, dx) + (Math.random() - .5) * 1.1;
+    v0[i] = diag * (.3 + Math.random() * 1.1);
+    dly[i] = Math.hypot(dx, dy) / 400 * .25 + Math.random() * .08;
+    ph[i] = Math.random() * 6.28;
+  }
+
+  // cover tiles
+  const T = Math.max(20, Math.round(Math.max(W, H) / 48)), cols = Math.ceil(W / T), rows = Math.ceil(H / T);
+  const tx = new Float32Array(cols * rows), ty = new Float32Array(cols * rows), ts = new Float32Array(cols * rows);
+  const maxD = Math.hypot(Math.max(P.cx, W - P.cx), Math.max(P.cy, H - P.cy));
+  for (let j = 0; j < tx.length; j++) {
+    tx[j] = (j % cols + .5) * T; ty[j] = (Math.floor(j / cols) + .5) * T;
+    ts[j] = .15 + Math.hypot(tx[j] - P.cx, ty[j] - P.cy) / maxD + Math.random() * .25;
+  }
+  const TD = .55, END = 2.6, K = 1.5;
+  const ease = p => p * p * (3 - 2 * p);
+  sfx(() => {});                             // keep the sound session alive
+
+  const t0 = performance.now();
+  (function frame(now) {
+    const t = (now - t0) / 1000;
+    c.clearRect(0, 0, W, H);
+    c.fillStyle = BG;
+    for (let j = 0; j < tx.length; j++) {
+      const p = (t - ts[j]) / TD;
+      if (p >= 1) continue;
+      const sz = (T + 1) * (p <= 0 ? 1 : 1 - ease(p));
+      c.fillRect(tx[j] - sz / 2, ty[j] - sz / 2, sz, sz);
+    }
+    for (let g = 0; g < 2; g++) {
+      c.fillStyle = COL[g];
+      for (let i = g ? P.n1 : 0, e = g ? n : P.n1; i < e; i++) {
+        const tt = t - dly[i];
+        let x = P.X[i], y = P.Y[i], sz = P.Z[i];
+        if (tt > 0) {
+          const d = v0[i] * (1 - Math.exp(-K * tt)) / K, side = Math.sin(tt * 2.2 + ph[i]) * d * .12;
+          x += Math.cos(ang[i]) * d - Math.sin(ang[i]) * side;
+          y += Math.sin(ang[i]) * d + Math.cos(ang[i]) * side;
+          sz *= tt < 1.2 ? 1 : Math.max(0, 1 - (tt - 1.2) / 1.1);
+        }
+        if (sz > .2) c.fillRect(x - sz / 2, y - sz / 2, sz, sz);
+      }
+    }
+    if (t < END) requestAnimationFrame(frame); else finishIntro();
+  })(t0);                                    // first frame is drawn at once, before the intro is hidden
+
+  fx.classList.add("on");
+  stage.classList.add("burst");
+  intro.classList.add("gone");               // the homepage underneath is revealed by the dissolving tiles
+}
+
+/* ---------- events ---------- */
+enterBtn.addEventListener("click", enterSite);
+document.getElementById("skip").addEventListener("click", skipIntro);
+document.getElementById("replayIntro").addEventListener("click", () => Promise.resolve(resumeAudio()).then(startIntro));
+document.addEventListener("keydown", e => { if (e.key === "Escape" && root.classList.contains("has-intro")) skipIntro(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) stopSound(); });
+
+soundBtn.addEventListener("click", () => {
+  if (soundOn) { soundOn = false; stopSound(); showSound(); return; }
+  if (!initAudio()) { soundBtn.disabled = true; soundBtn.title = "Sound is not supported in this browser"; return; }
+  soundOn = true; showSound();
+  // while the logo is still revealing, restart so the soundscape lines up with it
+  Promise.resolve(resumeAudio()).then(() => { if (state === "playing") startIntro(); });
+});
+
+showSound();
+if (root.classList.contains("has-intro")) startIntro();   // first visit: no sound until the visitor asks for it
+
+/* ============ 10. SITE BEHAVIOUR (navigation, form, small brand marks) ============ */
+root.classList.add("js-nav");
+
+// Mobile menu
+const nav = document.getElementById("nav"), navToggle = document.getElementById("navToggle");
+const setNav = open => { nav.classList.toggle("open", open); navToggle.setAttribute("aria-expanded", String(open)); };
+navToggle.addEventListener("click", () => setNav(!nav.classList.contains("open")));
+nav.addEventListener("click", e => { if (e.target.closest("a")) setNav(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && nav.classList.contains("open")) { setNav(false); navToggle.focus(); } });
+
+// Highlight the current section in the menu
+const navLinks = [...nav.querySelectorAll("a")];
+const alias = { "affiliate-websites": "what-we-do", tools: "what-we-do", faq: "insights" };
+const spy = new IntersectionObserver(entries => entries.forEach(en => {
+  if (!en.isIntersecting) return;
+  const id = alias[en.target.id] || en.target.id;
+  navLinks.forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + id));
+}), { rootMargin: "-40% 0px -55% 0px" });
+document.querySelectorAll("main section[id]").forEach(sec => spy.observe(sec));
+
+// Replay buttons inside the page content
+document.querySelectorAll("[data-replay]").forEach(b =>
+  b.addEventListener("click", () => Promise.resolve(resumeAudio()).then(startIntro)));
+
+// Brand marks drawn from the same PIXEL_MAP as the intro
+function drawPixelP(svg, x0, fill) {
+  cells.forEach(({ r, c }) => {
+    const e = document.createElementNS(svgNS, "rect");
+    e.setAttribute("x", x0 + c * pitch); e.setAttribute("y", r * pitch);
+    e.setAttribute("width", CELL); e.setAttribute("height", CELL); e.setAttribute("fill", fill);
+    svg.appendChild(e);
+  });
+}
+drawPixelP(document.getElementById("heroMark"), 0, "var(--accent)");
+const foot = document.getElementById("footMark");
+const fp = document.createElementNS(svgNS, "path");
+fp.setAttribute("d", "M0 0 H69 A41 41 0 0 1 69 82 H26 V138 H0 Z M26 26 H69 A15 15 0 0 1 69 56 H26 Z");
+fp.setAttribute("fill", "var(--ivory)"); fp.setAttribute("fill-rule", "evenodd");
+foot.appendChild(fp); drawPixelP(foot, 140, "var(--accent)");
+
+// "Explore Affiliate..." button pre-selects the service in the form
+const form = document.getElementById("enquiry");
+document.querySelectorAll("[data-service]").forEach(a =>
+  a.addEventListener("click", () => { form.elements.service.value = a.dataset.service; }));
+
+// Enquiry form: validates, then opens the visitor's email app with the message ready.
+// (A static site has no server to receive form posts. Swap this for a form service later if you like.)
+const status = document.getElementById("status");
+const rules = {
+  name:    v => v.trim() ? "" : "Please tell us your name.",
+  email:   v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? "" : "Please enter a valid email address, like name@example.com.",
+  service: v => v ? "" : "Please choose the kind of help you need.",
+  message: v => v.trim().length >= 10 ? "" : "Please add a few words about your project or question."
+};
+const errBox = { name: "e-name", email: "e-email", service: "e-service", message: "e-msg" };
+function checkField(name) {
+  const el = form.elements[name], msg = rules[name](el.value);
+  document.getElementById(errBox[name]).textContent = msg;
+  el.toggleAttribute("aria-invalid", !!msg); if (!msg) el.removeAttribute("aria-invalid"); else el.setAttribute("aria-invalid", "true");
+  return !msg;
+}
+Object.keys(rules).forEach(n => form.elements[n].addEventListener("blur", () => checkField(n)));
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const bad = Object.keys(rules).filter(n => !checkField(n));
+  if (bad.length) { status.textContent = "Please check the highlighted fields."; form.elements[bad[0]].focus(); return; }
+  const f = form.elements, to = form.dataset.email;
+  const body = `Name: ${f.name.value.trim()}\nEmail: ${f.email.value.trim()}\nService: ${f.service.value}\n\n${f.message.value.trim()}`;
+  status.textContent = `Thank you, ${f.name.value.trim()}. Your email app should open with your message ready to send. If nothing opens, you can email us at ${to}.`;
+  location.href = `mailto:${to}?subject=${encodeURIComponent("Enquiry from the Pair & Pixel website")}&body=${encodeURIComponent(body)}`;
+});
+</script>
+</body>
+</html>
